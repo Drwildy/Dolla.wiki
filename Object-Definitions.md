@@ -1,4 +1,3 @@
-# Object Definition
 ## Envelope
 An envelope tracks money for a specific purpose for a month.  An envelope has a set budget amount for each month, and will display to the user how much has been spent for a given month/period.  As a transaction occurs and the user spends money, that amount is deducted from the envelope.  
 
