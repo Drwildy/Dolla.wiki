@@ -20,6 +20,7 @@ Each tab displays the entities for the respective tab. When you click on a row i
  - **Graph**:  This displays a line chart of the last three months of spending for this envelope
  - **Amount**:  On the right side, you can set how much money is going into this entity. The toggle lets you switch between a percentage of the total amount, or a set number.  The single arrow increases the numbers by 1, the big arrow increases the numbers by 5 (rounding to the nearest 5).  NOTE, percentages aren't available for week-to-week budgets.
 
+On the top bar, the plus button will show a dropdown for add transaction, envelope, bill, piggy bank
 
 ### Phone Version
 ![](https://user-images.githubusercontent.com/7231732/64571683-3a32b680-d32a-11e9-8316-3ad242ce2a8d.png)
