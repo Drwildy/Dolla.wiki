@@ -6,6 +6,7 @@
 * View entities
 * Make new transaction
 * Open more detailed entity view
+* Add paycheck
 
 ## Transactions
 * Lists all transactions
