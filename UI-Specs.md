@@ -26,3 +26,11 @@ On the top bar, the plus button will show a dropdown for add transaction, envelo
 ![](https://user-images.githubusercontent.com/7231732/64571683-3a32b680-d32a-11e9-8316-3ad242ce2a8d.png)
 
 Very similar to the PC version.  Instead of expanding, clicking a row will navigate to a new screen with similar information. Note, the picture shows all entities in one column, but each entity will be put under its own tab.
+
+## Transaction
+
+### PC Version
+![](https://user-images.githubusercontent.com/7231732/64752319-c38de880-d4e4-11e9-9e29-72bd4772f9ea.png)
+
+### Phone Version
+![](https://user-images.githubusercontent.com/7231732/64752321-c4bf1580-d4e4-11e9-9e49-8ad52d0bf1be.png)
